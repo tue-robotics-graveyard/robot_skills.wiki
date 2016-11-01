@@ -1,8 +1,12 @@
 The Amigo-console
 =================
 
-The Amigo-console, started with ```bash
-amigo-console```, is intended to provide high-level control to all of Amigo's parts through an object oriented interface written in Python
+The Amigo-console, started with 
+```bash
+amigo-console
+```
+
+, is intended to provide high-level control to all of Amigo's parts through an object oriented interface written in Python
 Some shortcuts are provided to speed up some common commands. If you have some frequently needed command, feel free to add your shortcut.
 
 The console uses the same interface to Amigo as the high-level executives for RoboCup-challenges use.
@@ -31,7 +35,6 @@ speak("Hello")
 * speak <sentence> 
 * praat <sentence> #speak in Dutch
 * go <x,y,phi>  # and optionally specify a frame="/base_link" (default = "/map")
-
 ```
 
 # Parts and their methods
