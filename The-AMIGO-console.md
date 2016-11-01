@@ -1,6 +1,8 @@
-= The Amigo-console =
+The Amigo-console
+=================
 
-The Amigo-console, started with <pre>amigo-console</pre>, is intended to provide high-level control to all of Amigo's parts through an object oriented interface written in Python
+The Amigo-console, started with ```bash
+amigo-console```, is intended to provide high-level control to all of Amigo's parts through an object oriented interface written in Python
 Some shortcuts are provided to speed up some common commands. If you have some frequently needed command, feel free to add your shortcut.
 
 The console uses the same interface to Amigo as the high-level executives for RoboCup-challenges use.
@@ -8,7 +10,15 @@ The console uses the same interface to Amigo as the high-level executives for Ro
 # Shortcuts
 Shortcuts are functions that wrap a method call to one of Amigo's parts.
 Because the amigo-console is wrapped in IPython, we can use some niceties from that. 
-One of such niceties is that you can type <pre>speak "Hello"</pre> instead of the more verbose <pre>speak("Hello")</pre>
+One of such niceties is that you can type 
+```python
+speak "Hello"
+``` 
+
+instead of the more verbose 
+
+```python
+speak("Hello")
 
 * head_reset
 * head_down
@@ -20,13 +30,22 @@ One of such niceties is that you can type <pre>speak "Hello"</pre> instead of th
 * left_open 
 * speak <sentence> 
 * praat <sentence> #speak in Dutch
-* go <x,y,phi>  and optionally specify a frame="/base_link" (default = "/map")
+* go <x,y,phi>  # and optionally specify a frame="/base_link" (default = "/map")
+
+```
 
 # Parts and their methods
 amigo consists of several software-parts, each represented by some Service and/or ActionClients.
-These can be accessed by typing <pre>amigo.<part></pre> and each parts has several methods. Parts and methods thereof can be accessed via tab-completion as well.
+These can be accessed by typing 
+```python
+amigo.<part>
+```
+and each parts has several methods. Parts and methods thereof can be accessed via tab-completion as well.
 If you have questions on how to call a method, type the name of the method with a '?' at the end:
-<pre>amigo.base.send_goal?</pre>
+
+```python
+amigo.base.send_goal?
+```
 Typing ?? at the end gives more detailed info.
 As mentioned earlier, you may optionally omit the () when calling methods and functions, IPython takes care of that.
 
